@@ -393,3 +393,4 @@ redeploys and don't re-download on cold starts.
 MIT. Model weights retain their original licenses (BLIP = BSD-3, YOLOv8 =
 AGPL-3, EasyOCR = Apache-2, faster-whisper = MIT).
 # Khushal-Arya-IC-2K22-42-MM-TEST-1
+# Khushal-Arya-IC-2K22-42-MM-TEST-1
