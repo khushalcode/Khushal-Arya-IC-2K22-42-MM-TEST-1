@@ -1,0 +1,14 @@
+# Railway ignore list — keep build context small.
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+uploads/
+cache/
+*.log
+.env
+.env.local
+Dockerfile
+.dockerignore
+README.md
